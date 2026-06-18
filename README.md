@@ -105,6 +105,13 @@ There are two options to get the files for the web client.
 
 The following instructions will help you get the project up and running via the command line, or your preferred IDE.
 
+### Alternative docker build
+
+```bash
+docker build -t jellyfin-local .
+docker run -p 8080:8080 jellyfin-local
+```
+
 #### Running With Visual Studio
 
 To run the project with Visual Studio you can open the Solution (`.sln`) file and then press `F5` to run the server.
