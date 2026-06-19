@@ -107,9 +107,11 @@ The following instructions will help you get the project up and running via the 
 
 ### Alternative docker build
 
+This assumes you have built the web client and have the files in a directory called `jellyfin-web` in the same directory as the server directory.
+
 ```bash
 docker build -t jellyfin-local .
-docker run -p 8080:8080 jellyfin-local
+docker run -p 8096:8096 -v ../jellyfin-web/dist:/jellyfin-web jellyfin-local
 ```
 
 #### Running With Visual Studio
